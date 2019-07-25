@@ -1,4 +1,5 @@
-`{
+```json
+{
     entities: {
         users: {
             1: {
@@ -71,4 +72,5 @@
         reviewForm: ["You must pick a star rating"]
     },
     session: { currentUserId: 25 }
-}`
+}
+```
