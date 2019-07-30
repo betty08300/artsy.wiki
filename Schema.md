@@ -18,7 +18,6 @@
 | description | string    | not null                       |
 | price       | integer   | not null, indexed              |
 | images      | string[]  | not null                       |
-| quantity    | integer   | not null, indexed              |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
