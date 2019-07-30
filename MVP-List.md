@@ -1,4 +1,5 @@
 artsy, an etsy clone, is a marketplace for handmade goods. 
+### Push to Heroku 
 
 ### User sign up/demo mode (2 days)
 * User can create an account and login/logout 
@@ -18,3 +19,5 @@ artsy, an etsy clone, is a marketplace for handmade goods.
 
 ### Search (2 days)
 * Users can search for products 
+
+### Production Readme 
