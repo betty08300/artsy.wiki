@@ -4,25 +4,36 @@
         users: {
             1: {
                 id: 1,
-                first_name: Betty
+                first_name: Betty,
+                product_id: 10  
+
             },
             2: {
                 id: 2,
                 first_name: Bob
+                product_id: 11
             }
         },
         products: {
             10: {
                 id: 10,
+                user_id: 1,
                 title: "Coffee Table",
                 description: "Lift-top coffee table",
+                who: "I did",
+                what: "A finished product",
+                when: "made to order"
                 price: 30000,
                 images: ["https://placekitten.com/200/300", "https://placekitten.com/600/900"],
             },
             11: {
                 id: 11,
+                user_id: 2,
                 title: "Handmade Mug",
                 description: "Hand crafted with love",
+                who: "A member of my shop",
+                what: "A supply or tools to make things",
+                when: "before 2000"
                 price: 2000,
                 images: [
                     "https://placekitten.com/200/300",
