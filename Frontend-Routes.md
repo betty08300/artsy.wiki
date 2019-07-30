@@ -16,6 +16,7 @@ The following routes, defined in App, will render components between NavBar and 
   * SessionForm
 * `/listings`
   * ListingIndex
+    * ListingIndexItem
 * `/listings/new`
   * CreateListingForm
 * `/listing/:id`
@@ -24,5 +25,8 @@ The following routes, defined in App, will render components between NavBar and 
   * EditListingFrom
 * `/cart`
   * CartComponent
-* `/users/:id`
-  * UserComponent
+     *CartItem
+* `/seller/:id`
+  * SellerComponent
+     * SellerItemComponent
+
