@@ -11,7 +11,7 @@ artsy, an etsy clone, is a marketplace for handmade goods.
 
 ### Shopping Cart (2 days)
 * Users can add and remove items from their shopping carts. 
-* Payment option 
+* Total price of purchasing products.
 
 ### Comments / Reviews (1 day)
 * Users can write comments on the product listing
