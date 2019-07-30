@@ -18,7 +18,6 @@
                 description: "Lift-top coffee table",
                 price: 30000,
                 images: ["https://placekitten.com/200/300", "https://placekitten.com/600/900"],
-                quantity: 8
             },
             11: {
                 id: 11,
@@ -29,7 +28,6 @@
                     "https://placekitten.com/200/300",
                     "https://placekitten.com/600/900"
                 ],
-                quantity: 20
             }
         },
         reviews: {
