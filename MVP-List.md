@@ -6,17 +6,12 @@ artsy, an etsy clone, is a marketplace for handmade goods.
 * Demo mode lets people try the site without creating an account 
 
 ### Product Listings (3 days)
-* Product Creation 
-   * Sellers can create/edit their product listing. 
-   * Listings page for shop manager 
-   * Sellers need to include product imgs, listing details, about the listing, description and price.
-* Product Editing 
-   * Sellers can edit their own products when on listing page.
-   * When save, redirct to my listing page. 
-   * Product index page 
-   * Product show page
-
-* All users can see all products 
+* My Listings (for shop managers)
+   * Sellers can create/edit their listings from this My Listings Index page
+   * Listings must include product imgs, listing details, about the listing, description and price.
+   * When listing is created/updated, redirect back to My Listings Index page
+* Product Viewing (ie. product show page)
+   * Product pages are viewable by all users
 
 ### Shopping Cart (2 days)
 * Users can add and remove items from their shopping carts. 
